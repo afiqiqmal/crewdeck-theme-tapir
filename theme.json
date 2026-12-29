@@ -1,0 +1,236 @@
+{
+  "format": 1,
+  "name": "Tapir",
+  "author": "afiqiqmal",
+  "licence": "MIT",
+  "description": "A Malayan tapir who does everything with its nose, with striped calves as subagents.",
+  "captain": "captain.glb",
+  "helper": "helper.glb",
+  "style": "cartoon",
+  "view": {
+    "zoom": 0.97,
+    "x": 0,
+    "y": -0.03
+  },
+  "helperView": {
+    "zoom": 0.97,
+    "x": 0,
+    "y": -0.03
+  },
+  "sounds": {
+    "needs_approval": "ask.wav",
+    "your_turn": "done.wav",
+    "failed": "oh-no.wav"
+  },
+  "once": [
+    "Faint"
+  ],
+  "animations": {
+    "idle": [
+      "Sit",
+      "Munch",
+      "EarFlap",
+      "Look",
+      "Yawn",
+      "Shower"
+    ],
+    "thinking": [
+      "Ponder",
+      "Snort",
+      "Idea",
+      "Pace"
+    ],
+    "running_tool": [
+      "NoseType",
+      "Paint",
+      "NoseBall",
+      "Sprint",
+      "Lift",
+      "Stir",
+      "Juggle",
+      "Frenzy"
+    ],
+    "waiting_subagent": [
+      "Munch",
+      "Tap",
+      "Watch",
+      "Whistle",
+      "NoseBall"
+    ],
+    "needs_approval": [
+      "Trumpet",
+      "NoseWave",
+      "Sign",
+      "Hop",
+      "Bell",
+      "Knock"
+    ],
+    "your_turn": [
+      "Shower",
+      "Offer",
+      "Cheer",
+      "Tada",
+      "Dance"
+    ],
+    "failed": [
+      "Stuck",
+      "Rain",
+      "Dizzy",
+      "Sulk",
+      "Faint"
+    ],
+    "unresponsive": [
+      "Droop",
+      "Doze",
+      "Stare"
+    ],
+    "ended": [
+      "MudBath",
+      "Sleep",
+      "Flop",
+      "Float"
+    ],
+    "planning": [
+      "Paint",
+      "Blueprint",
+      "Checklist",
+      "Ponder",
+      "Idea"
+    ],
+    "typing": [
+      "NoseType",
+      "Type",
+      "Frenzy",
+      "Groove"
+    ],
+    "hammering": [
+      "Hammer",
+      "Saw",
+      "Bonk",
+      "Lift"
+    ],
+    "searching": [
+      "Sniff",
+      "Magnify",
+      "Spyglass",
+      "Look"
+    ],
+    "completed": [
+      "Trumpet",
+      "AllDone",
+      "Twirl",
+      "Tada",
+      "EarFlap"
+    ],
+    "stopped": [
+      "MudBath",
+      "Sleep",
+      "Flop",
+      "Float"
+    ]
+  },
+  "helperAnimations": {
+    "idle": [
+      "Sit",
+      "Munch",
+      "EarFlap",
+      "Look",
+      "Yawn",
+      "Shower"
+    ],
+    "thinking": [
+      "Ponder",
+      "Snort",
+      "Idea",
+      "Pace"
+    ],
+    "running_tool": [
+      "NoseType",
+      "Paint",
+      "NoseBall",
+      "Sprint",
+      "Lift",
+      "Stir",
+      "Juggle",
+      "Frenzy"
+    ],
+    "waiting_subagent": [
+      "Munch",
+      "Tap",
+      "Watch",
+      "Whistle",
+      "NoseBall"
+    ],
+    "needs_approval": [
+      "Trumpet",
+      "NoseWave",
+      "Sign",
+      "Hop",
+      "Bell",
+      "Knock"
+    ],
+    "your_turn": [
+      "Shower",
+      "Offer",
+      "Cheer",
+      "Tada",
+      "Dance"
+    ],
+    "failed": [
+      "Stuck",
+      "Rain",
+      "Dizzy",
+      "Sulk",
+      "Faint"
+    ],
+    "unresponsive": [
+      "Droop",
+      "Doze",
+      "Stare"
+    ],
+    "ended": [
+      "MudBath",
+      "Sleep",
+      "Flop",
+      "Float"
+    ],
+    "planning": [
+      "Paint",
+      "Blueprint",
+      "Checklist",
+      "Ponder",
+      "Idea"
+    ],
+    "typing": [
+      "NoseType",
+      "Type",
+      "Frenzy",
+      "Groove"
+    ],
+    "hammering": [
+      "Hammer",
+      "Saw",
+      "Bonk",
+      "Lift"
+    ],
+    "searching": [
+      "Sniff",
+      "Magnify",
+      "Spyglass",
+      "Look"
+    ],
+    "completed": [
+      "Trumpet",
+      "AllDone",
+      "Twirl",
+      "Tada",
+      "EarFlap"
+    ],
+    "stopped": [
+      "MudBath",
+      "Sleep",
+      "Flop",
+      "Float"
+    ]
+  }
+}

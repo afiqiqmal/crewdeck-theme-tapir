@@ -1,0 +1,8 @@
+{
+  "name": "crewdeck-theme-tapir",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "build": "node source/build.mjs" },
+  "devDependencies": { "three": "0.188.0" }
+}
